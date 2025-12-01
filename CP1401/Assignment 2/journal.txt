@@ -1,0 +1,27 @@
+CP1401 Assignment 2 - Developer's Journal
+
+Name: Shehzad Rashid Chowdhury
+
+Assignment 1 Reflections and Lessons:
+
+In Assignment 1, I completed that assignment in 1 day. I wrote both the pseudocodes and the main code on the same day, not giving myself a rest. I thought that would be a good idea but it turns out I was wrong. My target was to reach 90% but I got 83% and I realized some mistakes that I made was in front of my eyes but I ignored them by thinking that it is not a big deal but it became. I realized that these small mistakes lead to big mistakes and that I got the answer from my Assignment 1 report. I didn't maintain the pattern that was given as the output in Assignment 1, I gave my own answer pattern. As a result, I lost few points for that mistake. Secondly, I did test before submitting but didn't do that for all weeks in my third program where it also wanted for 0 weeks. As a result, for 0 weeks the program crashed.
+I used to many comments for unnecessary things and didn't put that much of comments for the important part of the codes for which I lost half of my marks on commenting. 
+One important thing I learned is that I need to take a break after doing my pseudocode as it gets half of the job done. It is as important as the main code. I also did some basic spelling mistakes which was actually typing mistake and that is a big threat to my coding journey because one small wrong typing can be responsible for the entire program to crash. Other than these, I covered everything I could.  
+
+Work entities:
+
+Date: 24/11/2025  8:50 pm - 11:40 pm
+Work: Wrote pseudocodes for the program.
+Challenges:  It took some time to write down the pseudocode as it is a simulator. I did many mistakes where sometimes the logic didn't make sense, there were spelling mistakes. I wrote it in my way so that I can understand but there was a line where I didn't understand which one I put there and to figure it out, it took some time. Other than these, everything was fine.
+
+Date : 25/11/2025 9:50 pm to 1:40 am
+Work: Wrote the main program
+Challenged: The pseudocode was for two functions of the program not for the others. I had to write them down and they were small one but it took a huge amount of time to write the full code. I didn't test the code that day
+
+Date: 26/11/2025 
+Work: Tested the code and rewrite the code after finding errors
+Challenges: There were more than 30 error in my entire assignment including the main code and pseudocode. Like Assignment 1, there were many portions where the code didn't match with the output. So, I had to rewrite those parts again. Furthermore, there were some logical errors where I had to fix my code, basically, I wrote some extra stuff which later didn't match with the output. I wrote some complex codes where it could be done in 1 line. So, these are the things that I had to deal with. 
+
+Summary:
+
+I did the assignment-2 in 2 days. I took time to complete my assignment by taking lessons from assignment-1. The last day when I was going through my codes, I came across with multiple problems in my code including missing print function, mistyping, logical error, output wasn't like the output that the assignment required and other small mistakes. For me, this is a big program and I tried my best to be better than the previous assignment. I overcome my mistakes, gave time to my problem and even tried to match the comma with the given output so that my output matches with the output wanted by the assignment. 

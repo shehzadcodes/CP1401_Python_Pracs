@@ -1,0 +1,18 @@
+Quick questions:
+
+1. 'r' is read mode. It opens an existing file for reading only and we cannot write on this file. 'w' is write mode. It opens a file for writing and if the file already exists, it is overwritten.
+
+2. A file object is a python object returned by open() which lets program to interact with the file. It is a string that tells Python which file to open. The file's contents are the data inside the file usually obtained with .read() or .readline()
+So, file name is a string, file object is the tool python uses to access the file and file contents are the actual data stored in the file
+
+3. Closing a file is important because it saves any changes we made, frees system resources, prevents corruption and data loss.
+
+4. A literal value should be stored in a constant if it is used more than once, it may need to be changed later and it represents a fixed value.
+
+5. filename = "questions.txt"
+filename = "quick.docx"
+
+filename.split('.')[-1]
+This returns "txt" or "docx"
+
+6. Approximately 3-5 questions are enough to check the understanding.

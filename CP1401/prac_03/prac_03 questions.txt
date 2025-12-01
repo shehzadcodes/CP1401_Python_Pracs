@@ -1,0 +1,48 @@
+Quick questions:
+
+1. The "not equal to" operator in Python is !=
+2. The "less than or equal to" operator in Python is <=
+3. 11>8 (True)
+	3+4*2>2**3
+	= 3+8>8
+	=11>8
+4. True or False (True)
+	(4**3-2%3>4**4)
+	=64-2>256
+	=62>256
+	=False
+5. not True and False or True
+ = False and False or True
+ = False or True
+ = True
+6. (2*3+4)%2==0 (True)
+ = 10%2
+ = 0==0
+
+
+
+Patterns:
+
+1. if, elif, else
+2. if, else
+3. if, if, if
+4. if, elif, else
+5. if, else
+6. if, elif, else
+7. if, no else
+
+
+
+Logic Exercise:
+
+If Alice is the youngest then Bill is not the youngest or Bill is the youngest and Carl is not the youngest
+If Carl is the youngest then Alice is not the oldest and not youngest, Carl is or Alice is the oldest and Bill is the youngest and Carl is not the youngest. 
+
+Therefore, Bill is the youngest than Alice and Carl and Carl is younger than Alice which makes Alice the oldest.
+
+
+Reflection:
+
+1. Completing the assignments in time which saves a lot of time and helps me to understand early during lecture week and I will be doing this practice till the end of my course.
+2. Instead of writing algorithm and pseudocode, I jump on directly into coding which results different errors and also increases confusion. I should stop doing it.
+3. Till now I'm learning solo, a group study would be very beneficial in this case with my peers who are eager to learn and study seriously. Because, in my country I used to study like that with some of my friends and it really helped me understand a topic in different ways. 

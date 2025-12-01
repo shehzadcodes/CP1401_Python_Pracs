@@ -1,0 +1,30 @@
+Quick questions:
+
+1. Global constants should be placed at the top of the program and outside all of the functions.
+
+2. Two reasons why we should not use global variables are:
+	a. It makes debugging harder as any part of the program can change the variable.
+	b. It reduce the maintenance and readability which makes it harder to understand how data flows in the program.
+
+3. When we have two variables with the same name but in different functions, these are said to have different scopes.
+
+4. The red dot in the margin in PyCharm that pauses the program running when using the debugger is called a breakpoint.
+
+5. Here, SOME_VALUE is a constant which cannot be changed further but  it is also using += 1 which is wrong as it will change the value which was supposed to be fixed and making an error.
+
+6. The single most important design principle for designing functions is that a function should do 1 thing properly. 
+
+Logic Exercise:
+
+Yes, I read the statement correctly the first time
+
+Reflection:
+
+Three lessons that I learnt about myself are:
+
+a. doing the practical in time saved me from so many hustle
+b. not to be dependent on ai like chatgpt or others but rather can take instructions or help from it wherever I get stuck but eventually the entire practical had to be done by me. It kills that joy of performing a program which was coded by me.
+c. instead of rushing to the program, doing pseudocode is really essential as in some pracs I got stuck due to doing it quickly without pseudocode but later it helped me a lot while doing the practical
+
+
+
