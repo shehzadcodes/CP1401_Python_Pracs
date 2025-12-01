@@ -1,0 +1,47 @@
+Quick questions:
+
+1. Two valid and well-named variables are:
+
+* customer_id
+* total_bill
+
+2. Two valid but not well-named variables are:
+
+* num1
+* data
+
+3. Two invalid variable names are:
+
+* 2nd_data
+* current-value
+
+4. The naming convention for variables in Python:
+
+* Using lowercase letters.
+* Separating words with underscores.
+* The name of the variables must start with a letter or underscore but not a number.
+* Variables can contain letters, numbers and underscores.
+
+5. A constant is a value that can't be changed while a python program is running. For example, VAT_RATE = 0.07
+We use a constant when the value is fixed.
+
+6. Naming convention for constants:
+
+* All should be in uppercase letters
+* Separating words with underscore. Example: MAX_VALUE
+
+
+
+Logic Exercise:
+
+We have 10 black and 10 white socks. So, there are two different colors. If we take 2 random socks, then there is a probability to get 2 socks of different colors. If we take, 3 socks then we have a higher chance to get a pair of socks of same color.
+So, we should take at least 3 socks in order to get a pair of similar color without looking.
+
+
+Reflection:
+
+1. My current career goal is to become a System Analyst or IT Analyst. In five years, I see myself working in a professional IT environment where I can analyse business processes, design efficient technical solutions, and help organisations optimise their systems and technology infrastructure.
+
+2. The subjects I am studying are closely realated to industry-relevant skills and practical applications. They provide me with hand-to-hand experience and technical knowledge that are essential for a career in systems and IT analysis. By engaging in these practicals and projects, I am developing the problem-solving and analytical skills needed to perform effectively in real-world IT roles.
+
+3. To improve the value of my time at university, I plan to stay consistent with daily tasks, deepen my understanding of each course, and conduct deep research to explore topics beyond the classroom. Actively participating in projects, collaborating with peers, and seeking opportunities for internships or industry experience will also help me strengthen my skills and prepare for my future career.

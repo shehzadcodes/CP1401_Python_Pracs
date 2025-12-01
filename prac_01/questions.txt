@@ -1,0 +1,123 @@
+Logic Exercise:
+
+People = Brown, Jones & Smith
+Jobs = Project Manager, Consultant, Programmer
+
+Smith married Brown's sister. So, Brown is not the only child and again, Smith has a brother-in-law. So, both of them cannot be the only child.
+Jones is the only one left, so he is the only child and the programmer who earn the least.
+
+Smith earns more than the consultant. So, he is the Project Manager. Therefore, Brown is the Consultant. 
+
+Project Manager = Smith
+Consultant = Brown
+Programmer = Jones
+
+
+Algorithm 1:
+
+item_price 
+
+money_in_pocket 
+
+if money_in_pocket >= item_price
+	print: You can afford
+else
+	print: You can't afford
+
+
+Algorithm 2:
+	
+clean_room
+	while things_on_floor
+		print: Pick up
+clean_room
+		print: The floor is clean
+
+
+Problem Decomposition:
+1.
+Happy Photos needs a way to calculate the total charge for a customer's booking. The system will use the customer's name and the date of the booking to make a unique booking id. The hourly charge, and number of hours will be entered, and the total charge and id code will be displayed.
+
+Nouns(Things/Variables):				
+1. Customer
+2. Name
+3. Date
+4. Booking Id
+5. Hourly charge
+6. Number of hours
+7. Total change
+8. Id code
+
+Verbs(Actions/Processes):
+1. Calculate
+2. Use
+3. Make
+4. Enter
+5. Display
+
+Removing duplicate items, we are left with:
+
+Nouns:
+1. Customer name
+2. Date
+3. Booking id
+4. Hourly charge
+5. Number of hours
+6. Total charge
+
+Verbs:
+1. Calculate
+2. Enter
+3. Display
+
+Algorithm 3:
+
+customer_name
+booking_date
+hourly_charge
+number_of_hours
+
+booking_id = customer_name + booking_date
+total_charge = hourly_charge * number_of_hours
+
+print: booking_id
+print: total_charge
+
+2.
+A road trip planning system will ask the user for the distance travelled (in km) and the travel time in minutes. The user will then be shown the average speed (in km/hour) over the trip.
+
+Nouns(Things/Variables):
+1. User
+2. Distance travelled (km)
+3. time travel (min)
+4. average speed (km/hr)
+5. Trip
+
+Verbs(Actions/Processes):
+1. Ask
+2. Show
+3. Calculate
+
+Removing irrelevant items:
+
+Nouns:
+1. Distance travelled
+2. Travel time
+3. Average speed
+
+Verbs:
+1. Ask
+2. Show
+3. Calculate
+
+Algorithm 4:
+
+distance_travelled
+travel_time
+
+average_speed = distance_travelled / (travel_time / 60)
+print: average_speed
+
+
+
+	
